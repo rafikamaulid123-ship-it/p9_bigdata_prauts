@@ -1,0 +1,11 @@
+transaction_id,customer_id,product,category,price,quantity,transaction_date
+T001,C001,Laptop,Electronics,15000000,1,2024-01-01
+T002,C002,Phone,Electronics,8000000,2,2024-01-02
+T003,C003,Tablet,Electronics,6000000,3,2024-01-03
+T004,C001,Headphones,Accessories,500000,4,2024-01-04
+T005,C002,Monitor,Computing,2500000,2,2024-01-05
+T006,C004,Keyboard,Accessories,300000,5,2024-01-06
+T007,C005,Mouse,Accessories,200000,6,2024-01-07
+T008,C006,Printer,Computing,3500000,1,2024-01-08
+T009,C007,Laptop,Electronics,15000000,1,2024-01-09
+T010,C008,Phone,Electronics,8000000,2,2024-01-10
